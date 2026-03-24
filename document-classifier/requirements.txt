@@ -1,0 +1,13 @@
+transformers==4.40.0
+torch==2.2.2
+torchvision==0.17.2
+Pillow==10.3.0
+numpy==1.26.4
+fastapi==0.111.0
+uvicorn==0.29.0
+streamlit==1.35.0
+plotly==5.22.0
+scikit-learn==1.4.2
+accelerate==0.30.0
+python-multipart==0.0.9
+requests==2.31.0
